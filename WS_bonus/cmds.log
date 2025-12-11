@@ -1,0 +1,78 @@
+    1  cd ~
+    2  cd Desktop/
+    3  ls -latr
+    4  mkdir cs149
+    5  cd cs149
+    6  date
+    7  pwd
+    8  cd ~
+    9  cd Desktop/cs149
+   10  ls -latr
+   11  mkdir wsA
+   12  cd wsA
+   13  ls -latr
+   14  echo $?
+   15  man ps
+   16  ps aux
+   17  top
+   18  wget https://github.com/torvalds/linux/archive/master.zip
+   19  unzip master.zip
+   20  cd linux-master
+   21  pwd
+   22  alias l='ls -latr'
+   23  l
+   24  find .-name mem.c
+   25  find . -name mem.c
+   26  find . -name mem.c | xargs head
+   27  find . -name mem.c | xargs grep 86
+   28  cd ..
+   29  pwd
+   30  pstree
+   31  ps -a -f -x
+   32  ps -a -f -x | more
+   33  top
+   34  man kill
+   35  echo $?
+   36  echo $$
+   37  cd ~/Desktop/
+   38  cd cs149
+   39  cd wsA
+   40  ls | wc
+   41  ls | sort
+   42  ls | sort | wc
+   43  ls -latr /bin/ > a.out
+   44  cat a.out | more
+   45  strace ls
+   46  du -sh .
+   47  df -i
+   48  history > worksheetA.log
+   49  head worksheetA.log
+   50  tail worksheetA.log
+   51  cat worksheetA.log
+   52  sudo apt install telnet
+   53  sudo apt install telnetd
+   54  systemctl status inetd
+   55  sudo ufw allow 23/tcp
+   56  sudo ufw reload
+   57  sudo useradd telnet
+   58  sudo passwd telnet
+   59  telnet -l telnet 5.182.18.49 25
+   60  telnet -l telnet 10.0.2.15 25
+   61  pwd
+   62  sudo apt install git-all
+   63  pwd
+   64  cd ~
+   65  cd Desktop/
+   66  ls -latr
+   67  mkdir cs149
+   68  cd cs149
+   69  git init
+   70  git remote add origin https://github.com/notarioethan/cs149.git
+   71  git config --global user.email "notarioethan@gmail.com"
+   72  git config --global user.name "Ethan"
+   73  mkdir WS_bonus
+   74  cd WS_bonus
+   75  git add .
+   76  wget -O out.pdf https://tinyurl.com/yy94jltt
+   77  ls -latr
+   78  history > cmds.log
